@@ -1,1 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset = "utf-8">
+	<link rel="stylesheet" type="text/css" href="css/styles.css">
+	<title>Form Home Page</title>
+</head>
+<body>
+	<h1 class="header">Homeless Alliance Form</h1>
 
+	<h2>Complete the form below about the Housing Resource Directory.</h2>
+
+	<form class="form-grid" id="information" method="post">
+		<fieldset>
+			<legend><strong>Property Owner & Contact Information</strong></legend>
+
+			<label for="owner">Owner of Unit (Business Name/First & Last Name)</label>
+			<input type="text" name="owner" id="owner" required>
+
+			<label for="pointcontact">Point of Contact (First & Last Name)</label>
+			<input type="text" name="pointcontact" id="pointcontact" required>
+
+			<label for="officehours">Office Hours (Days & Times)</label>
+			<input type="text" name="officehours" id="officehours" required>
+
+			<label for="phonenumber">Phone Number</label>
+			<input type="text" name="phonenumber" id="phonenumber" required>
+
+			<label for="email">Email Address</label>
+			<input type="email" name="email" id="email" required>
+		</fieldset>
+
+		<fieldset>
+			<legend><strong>Property Location & Unit Specifications</strong></legend>
+
+			<label for="physicaladdress">Physical Adddress of Available Unit</label>
+			<input type="text" name="physicaladdress" id="physicaladdress" required>
+
+			<label for="apartment">Unit or Apartment Number</label>
+			<input type="text" name="apartment" id="apartment" required>
+
+			<label for="county">County</label>
+			<input type="text" name="county" id="county" required>
+
+			<label for="bedrooms">Number of Bedrooms</label>
+			<input type="text" name="bedrooms" id="bedrooms" required>
+
+			<label for="footage">Square Footage</label>
+			<input type="text" name="footage" id="footage" required>
+
+			<label for="availability">Number of Available Units with Idential Specifications</label>
+			<input type="text" name="availability" id="availability" required>
+
+			<label for="lease">Lease Length</label>
+			<input type="text" name="lease" id="lease" required>
+
+		</fieldset>
+
+		<fieldset>
+			<legend><strong>Rental Costs & Move-In Requirements</strong></legend>
+
+			<label for="rent">Monthly Rent</label>
+			<input type="text" name="rent" id="lease" required>
+
+			<label for="deposit">Security Deposit and First Month's Rent Required?</label>
+			<input type="text" name="deposit" id="deposit" required>
+
+			<label for="requiremoney">Required Move-In Amount</label>
+			<input type="text" name="requiremoney" id="requiremoney" required>
+		</fieldset>
+
+		<fieldset>
+			<legend><strong>Utilities, Amenities & Accessibility</strong></legend>
+
+			<label for="electric">Do you want electricity included?</label>
+				<select name="electric" id="electric" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+			<label for="water">Do you want water included?</label>
+				<select name="water" id="water" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+			<label for="heat">Do you want heat included?</label>
+				<select name="heat" id="heat" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+			<label for="appliances">Do you want appliances included?</label>
+				<select name="appliances" id="appliances" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+			<label for="smoking">Do you want a smoking permitted place?</label>
+				<select name="smoking" id="smoking" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+			<label for="ada">Do you want an ADA accessible place?</label>
+				<select name="ada" id="ada" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+			</fieldset>
+
+			<fieldset>
+				<legend><strong>Pet Policies</strong></legend>
+				<label for="petfriend">Do you want a pet friendly place?</label>
+				<select name="petfriend" id="petfriend" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+				<label for="petdeposit">Please provide a pet deposit and amount, if you have a pet</label>
+				<input type="text" name="petdeposit" id="petdeposit">
+
+				<label for="restrictions">Pet Restrictions or Qualifications</label>
+				<input type="text" name="restrictions" id="restrictions">
+
+				<label for="monthpetrent">Monthly Pet Rent</label>
+				<input type="text" name="monthpetrent" id="monthpetrent">
+			</fieldset>
+
+			<fieldset>
+				<legend><strong>Tenant Screening & Eligibility</strong></legend>
+
+				<label for="credit">Credit Check is required</label>
+				<input type="text" name="credit" id="credit" required>
+
+				<label for="waive">Are you willing to waive credit check?</label>
+				<input type="text" name="waive" id="waive" required>
+
+				<label for="income">Income Qualifications</label>
+				<input type="text" name="income" id="income" required>
+
+				<label for="waiveincome">Are you willing to waive income qualifications?</label>
+				<input type="text" name="waiveincome" id="waiveincome" required>
+
+				<label for="backgroundcheck">Are you willing to have a background check?</label>
+					<select name="backgroundcheck" id="backgroundcheck" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+				<label for="backgroundfee">In order to do a background check, there is a fee.</label>
+				<input type="text" name="backgroundfee" id="backgroundfee" required>
+
+				<label for="waivecheck">Are you willing to waive the background check and fee?</label>
+				<select name="waivecheck" id="waivecheck" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+
+				<label for="agerequire">Age Requirements</label>
+				<input type="text" name="agerequire" id="agerequire" required>
+
+			</fieldset>
+
+			<fieldset>
+				<legend><strong>Availability & Housing Program Participation</strong></legend>
+
+				<label for="unitdate">Unit Availability Date</label>
+				<input type="text" name="unitdate" id="unitdate" required>
+
+				<label for="vaildcert">Do you have a <strong>valid certificate of occupancy</strong>?</label>
+				<select name="validcert" id="validcert" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+
+				<label for="rehousing">Are you willing to consider <strong>Rapid Re-Housing (RRH) or Permanent Supportive Housing (PSH) participants</strong>?</label>
+				<select name="rehousing" id="rehousing" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+			</fieldset>
+
+			<fieldset>
+				<legend><strong>Property Photos & Housing Profile</strong></legend>
+
+				<label for="profilelink">Housing Profile Link/Property Photos</label>
+				<input type="text" name="profilelink" id="profilelink" required>
+			</fieldset>
+
+			<fieldset>
+				<legend><strong>Submission Type & Returning Property Owners</strong></legend>
+
+				<label for="firsttime">First-Time Submission or Additional Rental Unit?</label>
+				<select name="firsttime" id="firsttime" required>
+					<option value="">Select One</option>
+					<option>Yes</option>
+					<option>No</option>
+				</select>
+
+				<label for="returning">Returning Owner's Business Name/Full Name</label>
+				<input type="text" name="returning" id="returning" required>
+
+				<label for="previous">Email Address Used on Previous Submission</label>
+				<input type="email" name="email" id="email">
+			</fieldset>
+
+			<input type="submit" id="submit" name="submit" value="Submit">
+
+</body>
+</html>
