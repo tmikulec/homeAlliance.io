@@ -30,6 +30,7 @@ nav a {
 }
 nav a:hover {
  color: #d9b45b;
+}
 .header {
  text-align: center;
  font-size: 34px;
@@ -56,7 +57,7 @@ fieldset {
      display: grid;
      grid-template-columns: 300px 250px;
      gap: 10px;
-     padding: 15px;
+     padding: 20px;
      margin-bottom: 20px;
  border: 1px solid #d8e1eb;
  border-radius: 12px;
@@ -67,6 +68,12 @@ fieldset {
  fieldset textarea {
   margin: 0 auto;
  }
+fieldset label {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 5px;
+}
 legend {
  color: #1c4569;
  font-size: 17px;
