@@ -8,14 +8,13 @@ nav {
  padding: 15px 40px;
  position: sticky;
  top: 0;
- color: black;
+ background-color: #183653;
 }
 nav ul {
  list-style: none;
  margin: 0;
  padding: 0;
  gap: 30px;
- color: black;
 }
 nav li {
  display: flex;
@@ -28,6 +27,8 @@ nav a {
  font-weight: bold;
  padding: 10px 5px;
 }
+nav a:hover {
+ color: #d9b45b;
 .header {
  text-align: center;
  font-size: 34px;
