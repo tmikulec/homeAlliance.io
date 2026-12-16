@@ -60,7 +60,13 @@ fieldset {
      margin-bottom: 20px;
  border: 1px solid #d8e1eb;
  border-radius: 12px;
+ text-align: center;
     }
+ fieldset input,
+ fieldset select, 
+ fieldset textarea {
+  margin: 0 auto;
+ }
 legend {
  color: #1c4569;
  font-size: 17px;
