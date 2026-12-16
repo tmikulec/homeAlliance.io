@@ -56,20 +56,23 @@ fieldset {
  display: grid;
  grid-template-columns: 1fr;
  justify-items: center;
- gap: 8px;
+ text-align: center;
+ gap: 5px;
  padding: 20px;
  margin-bottom: 20px;
  border: 1px solid #d8e1eb;
  border-radius: 12px;
- text-align: center;
 }
 fieldset label {
+ display: block;
  text-align: center;
+ width: 100%;
 }
 
 fieldset input,
 fieldset select,
 fieldset textarea {
+ display: block;
  margin: 0 auto 10px;
  width: 250px;
  box-sizing: border-box;
@@ -82,7 +85,13 @@ legend {
 
 .form-grid {
  max-width: 1100px;
+ width: 90%;
  margin: 0 auto 50px;
  padding: 0;
  display: grid;
+}
+
+#submit {
+ display: block;
+ margin: 20px auto;
 }
