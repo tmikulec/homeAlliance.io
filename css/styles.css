@@ -90,7 +90,12 @@ legend {
  padding: 0;
  display: grid;
 }
-
+.button-group {
+ display: flex;
+ gap: 15px;
+ margin: 20px auto;
+ justify-content: center;
+}
 #submit, 
 #save {
  display: inline-block;
