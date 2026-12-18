@@ -91,7 +91,8 @@ legend {
  display: grid;
 }
 
-#submit {
+#submit, 
+#save {
  display: block;
  margin: 20px auto;
 }
