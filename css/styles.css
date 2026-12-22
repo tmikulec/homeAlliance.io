@@ -172,3 +172,12 @@ justify-content: center;
  background-color: #d9b45b;
  color: #183653;
  border-color: #d9b45b;
+}
+
+.welcome-options2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto;
+    width: 100%;
+}
