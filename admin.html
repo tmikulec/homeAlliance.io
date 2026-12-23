@@ -17,19 +17,40 @@
 	</nav>
 	<h1 class="header">Login Page</h1>
 	<h2>Please login in to add new housing properties or create changes:</h2>
-
+<form>
 	<fieldset class="admin">
 		<label for="username">Username:</label>
 		<input type="text" name="username" id="username" required>
 
 		<label for="password">Password:</label>
-		<input type="text" name="password" id="password" required>
+		<input type="password" name="password" id="password" required>
 	</fieldset>
 
 	<input type="submit" id="submit" name="submit" value="Submit">
-
+</form>
 	<h3>If you do not have an account, and would like to create one,</h3>
 	<a href="./createAccount.html">Click here!</a>
+
+	<script>
+    document.getElementById("login").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        let username = document.getElementById("username").value;
+        let password = document.getElementById("password").value;
+
+        if (username === "landlord" && password === "12345") {
+
+            window.location.href = "./landlord.html";
+
+        } else {
+
+            echo("Incorrect username or password. Please try again.");
+
+        }
+
+    });
+</script>
 	
 </body>
 </html>
